@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SWIMS Dashboard</title>
+</head>
+
+<body>
+
+<h1>Shashogo Woreda Integrated Management System</h1>
+
+<p>Welcome to SWIMS dashboard.</p>
+
+</body>
+</html>
